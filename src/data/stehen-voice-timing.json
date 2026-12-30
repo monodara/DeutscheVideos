@@ -1,0 +1,490 @@
+{
+  "s0.count": {
+    "frames": 72,
+    "voice": "十九个前缀,十九个动词。"
+  },
+  "s0.gaps": {
+    "frames": 60,
+    "voice": "但有三个,配不出来。"
+  },
+  "s0.newverb": {
+    "frames": 52,
+    "voice": "就变成新的动词。"
+  },
+  "s0.next": {
+    "frames": 47,
+    "voice": "我们逐个来看。"
+  },
+  "s0.nouns": {
+    "frames": 60,
+    "voice": "大多数还能配一个名词。"
+  },
+  "s0.prefix": {
+    "frames": 35,
+    "voice": "给它加上前缀,"
+  },
+  "s0.verb": {
+    "frames": 69,
+    "voice": "一个动词,意思是站。"
+  },
+  "s1.drift": {
+    "frames": 63,
+    "voice": "站起来,变成了起义。"
+  },
+  "s1.machine": {
+    "frames": 53,
+    "voice": "这是一台造词机。"
+  },
+  "s1.noun": {
+    "frames": 43,
+    "voice": "再换成词干名词,"
+  },
+  "s1.prefix": {
+    "frames": 34,
+    "voice": "装上一个前缀,"
+  },
+  "s1.result": {
+    "frames": 85,
+    "voice": "得到一个名词,意思是起义。"
+  },
+  "s1.stem": {
+    "frames": 32,
+    "voice": "放进一个词干,"
+  },
+  "s1.theme": {
+    "frames": 91,
+    "voice": "这一集,名词的意思会漂得很远。"
+  },
+  "s1.verb": {
+    "frames": 88,
+    "voice": "出来一个新动词,意思是起床。"
+  },
+  "s2.a": {
+    "frames": 75,
+    "voice": "A区:十根可分前缀。"
+  },
+  "s2.b": {
+    "frames": 61,
+    "voice": "B区:六个不可分前缀,"
+  },
+  "s2.b2": {
+    "frames": 62,
+    "voice": "像黑盒,只看结果。"
+  },
+  "s2.c": {
+    "frames": 53,
+    "voice": "C区:三个两可前缀,"
+  },
+  "s2.c2": {
+    "frames": 62,
+    "voice": "两种读法,意思不同。"
+  },
+  "s2.intro": {
+    "frames": 65,
+    "voice": "整台机器分成三个区。"
+  },
+  "s2.next": {
+    "frames": 51,
+    "voice": "先从 A 区开始。"
+  },
+  "s3.ab.act": {
+    "frames": 83,
+    "voice": "离开一段。两人隔开站。"
+  },
+  "s3.ab.noun": {
+    "frames": 64,
+    "voice": "它的名词,是距离。"
+  },
+  "s3.ab.verb": {
+    "frames": 68,
+    "voice": "意思是翘起,隔开。"
+  },
+  "s3.an.act": {
+    "frames": 61,
+    "voice": "靠上去。站到队伍后面。"
+  },
+  "s3.an.noun": {
+    "frames": 64,
+    "voice": "它的名词,却是得体。"
+  },
+  "s3.an.verb": {
+    "frames": 84,
+    "voice": "意思是排队,也指待办。"
+  },
+  "s3.auf.act": {
+    "frames": 72,
+    "voice": "向上。人从躺着站起来。"
+  },
+  "s3.auf.extra": {
+    "frames": 71,
+    "voice": "一群人站起来,就是起义。"
+  },
+  "s3.auf.noun": {
+    "frames": 67,
+    "voice": "它的名词,却是起义。"
+  },
+  "s3.auf.verb": {
+    "frames": 74,
+    "voice": "意思是起床,站起来。"
+  },
+  "s3.aus.act": {
+    "frames": 64,
+    "voice": "在外面。位置还空着。"
+  },
+  "s3.aus.noun": {
+    "frames": 62,
+    "voice": "它的名词,是罢工。"
+  },
+  "s3.aus.verb": {
+    "frames": 84,
+    "voice": "意思是还没到来,也指忍受。"
+  },
+  "s3.bei.act": {
+    "frames": 59,
+    "voice": "在旁边。站过去扶一把。"
+  },
+  "s3.bei.noun": {
+    "frames": 65,
+    "voice": "它的名词,是援助。"
+  },
+  "s3.bei.verb": {
+    "frames": 53,
+    "voice": "意思是帮助。"
+  },
+  "s3.durch.act": {
+    "frames": 67,
+    "voice": "穿过。顶着风雨站到最后。"
+  },
+  "s3.durch.noun": {
+    "frames": 42,
+    "voice": "但没有名词。"
+  },
+  "s3.durch.verb": {
+    "frames": 59,
+    "voice": "意思是挺过去。"
+  },
+  "s3.ein.act": {
+    "frames": 78,
+    "voice": "站进来,就是担保。少用。"
+  },
+  "s3.ein.noun": {
+    "frames": 57,
+    "voice": "名词是首秀。"
+  },
+  "s3.intro.first": {
+    "frames": 61,
+    "voice": "先看最常用的五根。"
+  },
+  "s3.intro.pipes": {
+    "frames": 59,
+    "voice": "它有十根可分前缀的管道,"
+  },
+  "s3.intro.verb": {
+    "frames": 62,
+    "voice": "这个动词,意思是站。"
+  },
+  "s3.intro.way": {
+    "frames": 64,
+    "voice": "每一根,都是一种站法。"
+  },
+  "s3.nach.act": {
+    "frames": 84,
+    "voice": "站在后面,就是逊色。少用。"
+  },
+  "s3.nach.noun": {
+    "frames": 40,
+    "voice": "没有名词。"
+  },
+  "s3.outro.count": {
+    "frames": 51,
+    "voice": "十根管,十个新动词,"
+  },
+  "s3.outro.der": {
+    "frames": 65,
+    "voice": "都是阳性的词干名词。"
+  },
+  "s3.outro.drift": {
+    "frames": 70,
+    "voice": "而且,意思大多漂走了。"
+  },
+  "s3.outro.nouns": {
+    "frames": 29,
+    "voice": "八个有名词,"
+  },
+  "s3.vor.act": {
+    "frames": 63,
+    "voice": "在前面。站到队伍最前。"
+  },
+  "s3.vor.extra": {
+    "frames": 76,
+    "voice": "站在最前面的人,就是领导。"
+  },
+  "s3.vor.noun": {
+    "frames": 59,
+    "voice": "它的名词,是董事会。"
+  },
+  "s3.vor.verb": {
+    "frames": 74,
+    "voice": "意思是突出,也指主管。"
+  },
+  "s3.zu.act": {
+    "frames": 68,
+    "voice": "朝向他。这一份归他。"
+  },
+  "s3.zu.noun": {
+    "frames": 65,
+    "voice": "它的名词,却是状态。"
+  },
+  "s3.zu.verb": {
+    "frames": 56,
+    "voice": "意思是应得。"
+  },
+  "s4.aux": {
+    "frames": 61,
+    "voice": "注意,这个词的助动词不一样,"
+  },
+  "s4.end": {
+    "frames": 48,
+    "voice": "前缀跳到句尾。"
+  },
+  "s4.intro": {
+    "frames": 75,
+    "voice": "十根管道,都是可分前缀。"
+  },
+  "s4.irr": {
+    "frames": 47,
+    "voice": "分词也不规则。"
+  },
+  "s4.jump": {
+    "frames": 63,
+    "voice": "前缀在句子里会跳开。"
+  },
+  "s4.past": {
+    "frames": 80,
+    "voice": "完成时里,有个音节钻进中间。"
+  },
+  "s4.stress": {
+    "frames": 60,
+    "voice": "可分前缀要重读。"
+  },
+  "s4.v2": {
+    "frames": 47,
+    "voice": "动词词干站第二位,"
+  },
+  "s4.wrong": {
+    "frames": 91,
+    "voice": "像这样留在原位,德语不答应。"
+  },
+  "s5.be.noun": {
+    "frames": 60,
+    "voice": "它的名词,是库存。"
+  },
+  "s5.be.verb": {
+    "frames": 100,
+    "voice": "第一个,意思是存在,也指考试通过。"
+  },
+  "s5.ent.noun": {
+    "frames": 79,
+    "voice": "它的名词换了词尾,是阴性。"
+  },
+  "s5.ent.verb": {
+    "frames": 71,
+    "voice": "下一个,意思是产生。"
+  },
+  "s5.er.noun": {
+    "frames": 79,
+    "voice": "这个动词很少用,也没有名词。"
+  },
+  "s5.er.verb": {
+    "frames": 67,
+    "voice": "最后一个,管子卡住了。"
+  },
+  "s5.ge.noun": {
+    "frames": 87,
+    "voice": "名词是供词,又是一种新词尾。"
+  },
+  "s5.ge.verb": {
+    "frames": 70,
+    "voice": "再一个,意思是招认。"
+  },
+  "s5.intro": {
+    "frames": 74,
+    "voice": "六个不可分前缀,是黑盒。"
+  },
+  "s5.look": {
+    "frames": 62,
+    "voice": "看不见里面,只看出口。"
+  },
+  "s5.r1": {
+    "frames": 22,
+    "voice": "不重读,"
+  },
+  "s5.r2": {
+    "frames": 24,
+    "voice": "不跳尾,"
+  },
+  "s5.r3": {
+    "frames": 57,
+    "voice": "分词里没有那个音节。"
+  },
+  "s5.rules": {
+    "frames": 66,
+    "voice": "不可分前缀有三个标志:"
+  },
+  "s5.ver.noun": {
+    "frames": 63,
+    "voice": "它的名词,是理智。"
+  },
+  "s5.ver.verb": {
+    "frames": 50,
+    "voice": "意思是理解。"
+  },
+  "s5.wider.noun": {
+    "frames": 60,
+    "voice": "它的名词,是阻力。"
+  },
+  "s5.wider.verb": {
+    "frames": 49,
+    "voice": "意思是抵抗。"
+  },
+  "s6.face": {
+    "frames": 39,
+    "voice": "每根管子有两面,"
+  },
+  "s6.intro": {
+    "frames": 84,
+    "voice": "最后三个前缀,可分也可不分。"
+  },
+  "s6.key": {
+    "frames": 52,
+    "voice": "看重音落在哪儿。"
+  },
+  "s6.outro": {
+    "frames": 65,
+    "voice": "重音,就是翻面的开关。"
+  },
+  "s6.ueber.insep": {
+    "frames": 101,
+    "voice": "翻过来,重音在后面,意思是挺过去。"
+  },
+  "s6.ueber.noun": {
+    "frames": 86,
+    "voice": "名词是阳性,指突出的部分。"
+  },
+  "s6.ueber.sep": {
+    "frames": 87,
+    "voice": "第一根,重音在前面,意思是突出来。"
+  },
+  "s6.um.insep": {
+    "frames": 71,
+    "voice": "翻过来,意思是围成一圈。"
+  },
+  "s6.um.noun": {
+    "frames": 64,
+    "voice": "名词却漂成了情况。"
+  },
+  "s6.um.sep": {
+    "frames": 117,
+    "voice": "第三根,重音在前面,口语里指死掉,很少用。"
+  },
+  "s6.unter.insep": {
+    "frames": 80,
+    "voice": "翻过来,意思是隶属于谁。"
+  },
+  "s6.unter.noun": {
+    "frames": 69,
+    "voice": "名词是避雨的地方。"
+  },
+  "s6.unter.sep": {
+    "frames": 100,
+    "voice": "第二根,重音在前面,是站到底下避雨。"
+  },
+  "s7.how": {
+    "frames": 91,
+    "voice": "动词变名词,看它走哪条传送带。"
+  },
+  "s7.inf": {
+    "frames": 111,
+    "voice": "第四条,动词原形直接当名词,也是中性。"
+  },
+  "s7.inf.any": {
+    "frames": 66,
+    "voice": "每个动词都能这样用。"
+  },
+  "s7.intro": {
+    "frames": 51,
+    "voice": "名词化车间。"
+  },
+  "s7.nis": {
+    "frames": 90,
+    "voice": "第三条,新的词尾,变成中性。"
+  },
+  "s7.nis.note": {
+    "frames": 82,
+    "voice": "理解的另一个名词,也走这一条。"
+  },
+  "s7.stem": {
+    "frames": 85,
+    "voice": "第一条,词干直接变成名词。"
+  },
+  "s7.stem.count": {
+    "frames": 71,
+    "voice": "一共十四个,全是阳性。"
+  },
+  "s7.stem.drift": {
+    "frames": 80,
+    "voice": "黄色的几个,意思已经漂远了。"
+  },
+  "s7.sum": {
+    "frames": 62,
+    "voice": "看构词,猜冠词:"
+  },
+  "s7.sum.das": {
+    "frames": 71,
+    "voice": "第三、第四条,中性。"
+  },
+  "s7.sum.der": {
+    "frames": 53,
+    "voice": "词干名词,阳性;"
+  },
+  "s7.sum.die": {
+    "frames": 56,
+    "voice": "第二条词尾,阴性;"
+  },
+  "s7.ung": {
+    "frames": 95,
+    "voice": "第二条,换个词尾,变成阴性。"
+  },
+  "s8.bar": {
+    "frames": 54,
+    "voice": "阳性占了十四个。"
+  },
+  "s8.drift": {
+    "frames": 106,
+    "voice": "这台机器的特点:名词的意思会漂。"
+  },
+  "s8.intro": {
+    "frames": 59,
+    "voice": "回顾一下这台机器。"
+  },
+  "s8.key": {
+    "frames": 81,
+    "voice": "前缀改意思,构词定冠词。"
+  },
+  "s8.next": {
+    "frames": 74,
+    "voice": "下一台机器,换一个词干。"
+  },
+  "s8.nouns": {
+    "frames": 67,
+    "voice": "十六个名词,三个空位。"
+  },
+  "s8.stem": {
+    "frames": 45,
+    "voice": "一个词干,意思是站,"
+  },
+  "s8.verbs": {
+    "frames": 55,
+    "voice": "十九个前缀,十九个动词,"
+  }
+}

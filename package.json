@@ -1,0 +1,28 @@
+{
+  "name": "wortwerk",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Wortwerk · 德语造词厂 — data-driven Remotion video series for German word formation",
+  "scripts": {
+    "studio": "remotion studio",
+    "render:e02": "remotion render E02Pipes out/e02-pipes.mp4",
+    "render:e03": "remotion render E03Setzen out/e03-setzen.mp4",
+    "render:e04": "remotion render E04Fahren out/e04-fahren.mp4",
+    "render:e05": "remotion render E05Ziehen out/e05-ziehen.mp4",
+    "render:e06": "remotion render E06Stehen out/e06-stehen.mp4"
+  },
+  "dependencies": {
+    "@remotion/cli": "^4.0.0",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "remotion": "^4.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.12",
+    "@types/web": "^0.0.166",
+    "dotenv": "^18.0.10",
+    "microsoft-cognitiveservices-speech-sdk": "^1.53.0",
+    "tencentcloud-sdk-nodejs-tts": "^4.1.360",
+    "typescript": "^5.6.3"
+  }
+}
