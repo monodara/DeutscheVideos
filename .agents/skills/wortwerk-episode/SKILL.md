@@ -63,5 +63,5 @@ description: 制作 Wortwerk·德语造词厂 系列的一集 Remotion 视频(�
 
 - 用户说"继续"就做下一个场景,不重新讨论方案。
 - 凡是我替用户拍板的假设(预告指向、示例词选择),在报告里单独列出。
-- 系列排期由用户定(当前:E08 stellen → E09 nehmen → E10 kommen),预告只点名下一集。
+- 系列排期由用户定(当前:E08 stellen → E09 setzen → E10 nehmen → E11 kommen;setzen 开头用"sitzen 坐着,setzen 让它坐"引入,以后可接 legen/liegen),预告只点名下一集。
 - 用户纠正数字或事实时,先查数据再答,不先附和。例:曾以为 "1 × 19 × 2 = 38",核对后只有 15 个名词。
