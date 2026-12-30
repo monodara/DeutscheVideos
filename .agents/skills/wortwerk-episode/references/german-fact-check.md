@@ -24,6 +24,19 @@
 - 两可(3):über, durch, unter(没有 um,因为 umziehen 已经在可分组)
 - 合计 17 个前缀。B 区(不可分离)只有 4 个,且全部能讲出结果,没有"卡住"的冷门项——这与 fahren 的 B 区不同。
 
+### 参考:geben 的结果(说明 C 区可以是空的)
+
+- 可分离 A(10):auf, an, aus, ab, zu, ein, vor, nach, mit, bei
+- 复合/副词前缀 X(4):heraus, wieder, hin, durch(durch 是介词,不要叫"副词前缀";geben 里只有可分读法)
+- 不可分离 B(6):be, er, ver, über, um, unter(über/um/unter 在 geben 里只有不可分读法,所以进 B 区,不做双面管)
+- 两可 C(0)。合计 20 个动词,18 个名词,2 个空位(nach, mit)。
+- 冠词 die 16 / das 1 / der 1,与 stehen(der 为主)正好相反。画面上的"词干名词定方向"(der Stand / die Gabe)是两集的观察,不是语法规则,要这么标注。
+
+## 释义必须查词典,不凭印象(E07 教训)
+
+E07 初稿有三处释义被用户指出:Eingabe 写成"申请书"(DWDS 是 输入 · 请愿书/上诉书),Zugabe 写成"赠品"(应为 返场 · 添加),Ausgabe 的"报刊的一期"查证后保留(DWDS: Nummer einer Zeitung)。
+规则:每个名词和动词的中文释义在写进数据前,逐个查 DWDS(必要时加 Duden、Wiktionary),在分镜文档里注明来源;用户质疑时先查再答,查实是对的就保留并给出处。
+
 ## 名词核对表(每个前缀一行)
 
 对每个前缀回答:

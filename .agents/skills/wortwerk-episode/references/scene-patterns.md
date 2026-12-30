@@ -74,6 +74,14 @@ TEMPO_FRAMES = {normal: 300, medium: 150, fast: 105}
 - 名词牌从右侧滑入,不要从左滑入,否则会压在冠词大字上。
 - 预告不点名下一个词干,除非用户已经指定。
 
+## E07 geben 的补充
+
+- **C 区为空时**:S2 地图仍画三区,C 区标空;S6 改讲 X 组(heraus/wieder/hin/durch),用普通管子,只换颜色,不另造新造型(用户明确要求)。
+- **S5 黑盒**:geben 的 B 区 6 个(含 über/um/unter),unter 只有名词 der Untergebene 常用,用"卡住"但仍亮出名词。
+- **S7 泳道多于 5 条时**(E07 有 6 条,-gabe 14 张分两行):标签宽度按最长文字算,牌子按泳道宽度缩放。
+- **S8 回顾 `RecapStage`**(`src/components/geben/RecapStage.tsx`):数字卡 → 本集冠词条与上集冠词条对比(上集计数从上集数据文件 import,不手写) → 词义漂移例子 → 结论大字 → 预告(两个小人对比图)。冠词小格只写数字,靠冠词色区分。
+- 额外示例名词(der Angeber、der Herausgeber)画成虚线,不计入总数。
+
 ## 接入 Sequence 的写法
 
 ```tsx

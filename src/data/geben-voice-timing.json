@@ -1,0 +1,526 @@
+{
+  "s0.count": {
+    "frames": 74,
+    "voice": "二十个前缀,二十个动词。"
+  },
+  "s0.die": {
+    "frames": 73,
+    "voice": "而且,名词几乎全是阴性。"
+  },
+  "s0.gaps": {
+    "frames": 62,
+    "voice": "但有两个,配不出来。"
+  },
+  "s0.newverb": {
+    "frames": 52,
+    "voice": "就变成新的动词。"
+  },
+  "s0.next": {
+    "frames": 47,
+    "voice": "我们逐个来看。"
+  },
+  "s0.nouns": {
+    "frames": 60,
+    "voice": "大多数还能配一个名词。"
+  },
+  "s0.prefix": {
+    "frames": 35,
+    "voice": "给它加上前缀,"
+  },
+  "s0.verb": {
+    "frames": 71,
+    "voice": "一个动词,意思是给。"
+  },
+  "s1.drift": {
+    "frames": 64,
+    "voice": "放弃,变成了任务。"
+  },
+  "s1.machine": {
+    "frames": 53,
+    "voice": "这是一台造词机。"
+  },
+  "s1.noun": {
+    "frames": 43,
+    "voice": "再换成词干名词,"
+  },
+  "s1.prefix": {
+    "frames": 34,
+    "voice": "装上一个前缀,"
+  },
+  "s1.result": {
+    "frames": 84,
+    "voice": "得到一个阴性名词,意思是任务。"
+  },
+  "s1.stem": {
+    "frames": 32,
+    "voice": "放进一个词干,"
+  },
+  "s1.theme": {
+    "frames": 110,
+    "voice": "上一集的词干名词是阳性,这一集是阴性。"
+  },
+  "s1.verb": {
+    "frames": 91,
+    "voice": "出来一个新动词,意思是放弃。"
+  },
+  "s2.a": {
+    "frames": 72,
+    "voice": "A区:十个可分前缀。"
+  },
+  "s2.b": {
+    "frames": 61,
+    "voice": "B区:六个不可分前缀,"
+  },
+  "s2.b2": {
+    "frames": 62,
+    "voice": "像黑盒,只看结果。"
+  },
+  "s2.c": {
+    "frames": 67,
+    "voice": "C区:这一次是空的。"
+  },
+  "s2.c2": {
+    "frames": 78,
+    "voice": "没有既能分、又能不分的前缀。"
+  },
+  "s2.intro": {
+    "frames": 65,
+    "voice": "整台机器分成三个区。"
+  },
+  "s2.next": {
+    "frames": 51,
+    "voice": "先从 A 区开始。"
+  },
+  "s2.x": {
+    "frames": 69,
+    "voice": "旁边还有四个,也能分开。"
+  },
+  "s3.ab.act": {
+    "frames": 93,
+    "voice": "离开手里。把作业交上去。"
+  },
+  "s3.ab.noun": {
+    "frames": 92,
+    "voice": "它的名词,是上交,也指税费。"
+  },
+  "s3.ab.verb": {
+    "frames": 52,
+    "voice": "意思是交出。"
+  },
+  "s3.an.act": {
+    "frames": 64,
+    "voice": "下一根。把数字报出来。"
+  },
+  "s3.an.extra": {
+    "frames": 98,
+    "voice": "爱吹牛的人,也有一个名词,是阳性。"
+  },
+  "s3.an.noun": {
+    "frames": 75,
+    "voice": "它的名词,是数据和说明。"
+  },
+  "s3.an.verb": {
+    "frames": 78,
+    "voice": "意思是说明,也指吹牛。"
+  },
+  "s3.auf.act": {
+    "frames": 79,
+    "voice": "第一根。把东西放下,不干了。"
+  },
+  "s3.auf.extra": {
+    "frames": 74,
+    "voice": "交到你手上的事,就是任务。"
+  },
+  "s3.auf.noun": {
+    "frames": 62,
+    "voice": "它的名词,却是任务。"
+  },
+  "s3.auf.verb": {
+    "frames": 76,
+    "voice": "意思是放弃,也指托运。"
+  },
+  "s3.aus.act": {
+    "frames": 59,
+    "voice": "向外。钱花出去。"
+  },
+  "s3.aus.noun": {
+    "frames": 99,
+    "voice": "它的名词,是支出,也指报刊的一期。"
+  },
+  "s3.aus.verb": {
+    "frames": 77,
+    "voice": "意思是花钱,也指发放。"
+  },
+  "s3.bei.act": {
+    "frames": 82,
+    "voice": "在旁边。附上一点东西。少用。"
+  },
+  "s3.bei.noun": {
+    "frames": 55,
+    "voice": "名词是附加物。"
+  },
+  "s3.ein.act": {
+    "frames": 57,
+    "voice": "进去。把字输进去。"
+  },
+  "s3.ein.noun": {
+    "frames": 76,
+    "voice": "名词是输入,也指请愿书。"
+  },
+  "s3.ein.verb": {
+    "frames": 45,
+    "voice": "意思是输入。"
+  },
+  "s3.intro.first": {
+    "frames": 61,
+    "voice": "先看最常用的五根。"
+  },
+  "s3.intro.pipes": {
+    "frames": 59,
+    "voice": "它有十根可分前缀的管道,"
+  },
+  "s3.intro.verb": {
+    "frames": 65,
+    "voice": "这个动词,意思是给。"
+  },
+  "s3.intro.way": {
+    "frames": 62,
+    "voice": "每一根,都是一种给法。"
+  },
+  "s3.mit.act": {
+    "frames": 69,
+    "voice": "一起。出门前让他带上。"
+  },
+  "s3.mit.noun": {
+    "frames": 49,
+    "voice": "这根也没有名词。"
+  },
+  "s3.nach.act": {
+    "frames": 93,
+    "voice": "跟在后面。对方一推,就退一步。"
+  },
+  "s3.nach.noun": {
+    "frames": 42,
+    "voice": "但没有名词。"
+  },
+  "s3.nach.verb": {
+    "frames": 51,
+    "voice": "意思是让步。"
+  },
+  "s3.outro.count": {
+    "frames": 51,
+    "voice": "十根管,十个新动词,"
+  },
+  "s3.outro.die": {
+    "frames": 66,
+    "voice": "全都是阴性的词干名词。"
+  },
+  "s3.outro.drift": {
+    "frames": 57,
+    "voice": "意思也漂得很远。"
+  },
+  "s3.outro.nouns": {
+    "frames": 29,
+    "voice": "八个有名词,"
+  },
+  "s3.vor.act": {
+    "frames": 68,
+    "voice": "在前面。戴上面具装样子。"
+  },
+  "s3.vor.noun": {
+    "frames": 57,
+    "voice": "名词是规定。"
+  },
+  "s3.vor.verb": {
+    "frames": 85,
+    "voice": "意思是假装,也指预先规定。"
+  },
+  "s3.zu.act": {
+    "frames": 59,
+    "voice": "加上去。再多加一份。"
+  },
+  "s3.zu.extra": {
+    "frames": 87,
+    "voice": "观众喊再来一首,就是要返场。"
+  },
+  "s3.zu.noun": {
+    "frames": 102,
+    "voice": "它的名词,是添加,演出里是返场。"
+  },
+  "s3.zu.verb": {
+    "frames": 98,
+    "voice": "意思是添加,更常用的是承认。"
+  },
+  "s4.aux": {
+    "frames": 75,
+    "voice": "这次的助动词,和上集的起床不一样,"
+  },
+  "s4.end": {
+    "frames": 48,
+    "voice": "前缀跳到句尾。"
+  },
+  "s4.intro": {
+    "frames": 86,
+    "voice": "A区十根管道,都是可分前缀。"
+  },
+  "s4.jump": {
+    "frames": 63,
+    "voice": "前缀在句子里会跳开。"
+  },
+  "s4.past": {
+    "frames": 80,
+    "voice": "完成时里,有个音节钻进中间。"
+  },
+  "s4.stem": {
+    "frames": 63,
+    "voice": "分词里,词干也不变。"
+  },
+  "s4.stress": {
+    "frames": 60,
+    "voice": "可分前缀要重读。"
+  },
+  "s4.v2": {
+    "frames": 47,
+    "voice": "动词词干站第二位,"
+  },
+  "s4.wrong": {
+    "frames": 91,
+    "voice": "像这样留在原位,德语不答应。"
+  },
+  "s5.be.noun": {
+    "frames": 102,
+    "voice": "它的名词是事件,换了个词尾,是阴性。"
+  },
+  "s5.be.verb": {
+    "frames": 104,
+    "voice": "第一个,意思是前往,要带反身代词。"
+  },
+  "s5.er.noun": {
+    "frames": 74,
+    "voice": "名词是结果,这个是中性。"
+  },
+  "s5.er.verb": {
+    "frames": 96,
+    "voice": "下一个,意思是得出,也指投降。"
+  },
+  "s5.intro": {
+    "frames": 82,
+    "voice": "B区六个不可分前缀,是黑盒。"
+  },
+  "s5.look": {
+    "frames": 62,
+    "voice": "看不见里面,只看出口。"
+  },
+  "s5.r1": {
+    "frames": 22,
+    "voice": "不重读,"
+  },
+  "s5.r2": {
+    "frames": 24,
+    "voice": "不跳尾,"
+  },
+  "s5.r3": {
+    "frames": 94,
+    "voice": "分词里没有那个音节,和原形长得一样。"
+  },
+  "s5.rules": {
+    "frames": 66,
+    "voice": "不可分前缀有三个标志:"
+  },
+  "s5.ueber.noun": {
+    "frames": 64,
+    "voice": "它的名词,是交接。"
+  },
+  "s5.ueber.verb": {
+    "frames": 55,
+    "voice": "意思是交给。"
+  },
+  "s5.um.noun": {
+    "frames": 78,
+    "voice": "名词是环境,也换了词尾。"
+  },
+  "s5.um.verb": {
+    "frames": 46,
+    "voice": "意思是围绕。"
+  },
+  "s5.unter.noun": {
+    "frames": 110,
+    "voice": "这个动词已经不用了,可名词还在,意思是下属。"
+  },
+  "s5.unter.verb": {
+    "frames": 67,
+    "voice": "最后一个,管子卡住了。"
+  },
+  "s5.ver.noun": {
+    "frames": 105,
+    "voice": "名词又回到词干名词,意思是授予。"
+  },
+  "s5.ver.verb": {
+    "frames": 75,
+    "voice": "意思是授予,也是原谅。"
+  },
+  "s6.durch.extra": {
+    "frames": 130,
+    "voice": "这个前缀在别的词里能分也能不分,在这里只能分开。"
+  },
+  "s6.durch.noun": {
+    "frames": 49,
+    "voice": "名词也是通报。"
+  },
+  "s6.durch.verb": {
+    "frames": 105,
+    "voice": "最后一个,意思是通报,比如广播里传消息。"
+  },
+  "s6.heraus.noun": {
+    "frames": 134,
+    "voice": "名词还是词干名词;出版的人,另有一个阳性名词。"
+  },
+  "s6.heraus.verb": {
+    "frames": 85,
+    "voice": "第一个,意思是交出,也指出版。"
+  },
+  "s6.hin.noun": {
+    "frames": 65,
+    "voice": "它的名词,是奉献。"
+  },
+  "s6.hin.verb": {
+    "frames": 111,
+    "voice": "再一个,带反身代词,意思是全心投入。"
+  },
+  "s6.intro": {
+    "frames": 72,
+    "voice": "A区旁边那四个,也能分开。"
+  },
+  "s6.kind": {
+    "frames": 86,
+    "voice": "可分前缀不一定是介词,副词也行。"
+  },
+  "s6.past": {
+    "frames": 74,
+    "voice": "分词里,那个音节夹在中间。"
+  },
+  "s6.rule": {
+    "frames": 50,
+    "voice": "规则和A区一样:"
+  },
+  "s6.wieder.noun": {
+    "frames": 80,
+    "voice": "它的名词,是复述,也是播放。"
+  },
+  "s6.wieder.verb": {
+    "frames": 98,
+    "voice": "下一个,意思是归还,也指复述和播放。"
+  },
+  "s7.gabe": {
+    "frames": 93,
+    "voice": "第一条,词干名词,前面加上前缀。"
+  },
+  "s7.gabe.count": {
+    "frames": 69,
+    "voice": "一共十四个,全是阴性。"
+  },
+  "s7.gabe.drift": {
+    "frames": 80,
+    "voice": "黄色的几个,意思已经漂远了。"
+  },
+  "s7.heit": {
+    "frames": 92,
+    "voice": "第三条,又一个词尾,还是阴性。"
+  },
+  "s7.how": {
+    "frames": 91,
+    "voice": "动词变名词,看它走哪条传送带。"
+  },
+  "s7.inf": {
+    "frames": 109,
+    "voice": "第六条,动词原形直接当名词,也是中性。"
+  },
+  "s7.inf.any": {
+    "frames": 66,
+    "voice": "每个动词都能这样用。"
+  },
+  "s7.intro": {
+    "frames": 51,
+    "voice": "名词化车间。"
+  },
+  "s7.nis": {
+    "frames": 81,
+    "voice": "第四条,这个词尾是中性。"
+  },
+  "s7.person": {
+    "frames": 94,
+    "voice": "第五条,指人的名词,是阳性。"
+  },
+  "s7.person.note": {
+    "frames": 97,
+    "voice": "吹牛的人、编者,也指人,这里不计入。"
+  },
+  "s7.sum": {
+    "frames": 62,
+    "voice": "看构词,猜冠词:"
+  },
+  "s7.sum.das": {
+    "frames": 58,
+    "voice": "第四、第六条,中性;"
+  },
+  "s7.sum.der": {
+    "frames": 64,
+    "voice": "指人的,阳性。"
+  },
+  "s7.sum.die": {
+    "frames": 49,
+    "voice": "前三条,阴性;"
+  },
+  "s7.ung": {
+    "frames": 87,
+    "voice": "第二条,换个词尾,也是阴性。"
+  },
+  "s7.ung.note": {
+    "frames": 75,
+    "voice": "原谅的那个名词,也走这一条。"
+  },
+  "s8.bar": {
+    "frames": 53,
+    "voice": "阴性占了十六个。"
+  },
+  "s8.drift": {
+    "frames": 106,
+    "voice": "这台机器的特点:名词的意思会漂。"
+  },
+  "s8.intro": {
+    "frames": 59,
+    "voice": "回顾一下这台机器。"
+  },
+  "s8.key": {
+    "frames": 81,
+    "voice": "前缀改意思,构词定冠词。"
+  },
+  "s8.next": {
+    "frames": 70,
+    "voice": "下一集,换一个新词干。"
+  },
+  "s8.next2": {
+    "frames": 89,
+    "voice": "上集是站着,下一集是让它站。"
+  },
+  "s8.nouns": {
+    "frames": 69,
+    "voice": "十八个名词,两个空位。"
+  },
+  "s8.stem": {
+    "frames": 50,
+    "voice": "一个词干,意思是给,"
+  },
+  "s8.verbs": {
+    "frames": 57,
+    "voice": "二十个前缀,二十个动词,"
+  },
+  "s8.vs": {
+    "frames": 94,
+    "voice": "上集正好相反,阳性占了十四个。"
+  },
+  "s8.why": {
+    "frames": 122,
+    "voice": "原因在词干名词:一个是阳性,一个是阴性。"
+  }
+}

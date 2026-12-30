@@ -7,7 +7,7 @@ export type StemId =
   | 'stellen' | 'ziehen' | 'greifen' | 'fassen' | 'fangen'
   | 'führen' | 'brechen' | 'wenden' | 'hängen' | 'binden'
   | 'gehen' | 'fahren' | 'laufen' | 'stehen' | 'suchen'
-  | 'denken' | 'sehen' | 'sagen' | 'rufen' | 'drücken' | 'bauen';
+  | 'denken' | 'sehen' | 'sagen' | 'rufen' | 'drücken' | 'bauen' | 'geben';
 
 export type Morpheme = {
   t: string;
@@ -365,7 +365,36 @@ export const STEHEN_SAMPLES: WordEntry[] = [
   },
 ];
 
-export const ALL_WORDS: WordEntry[] = [...SETZEN_LINE, ...E02_SAMPLES, ...FAHREN_SAMPLES, ...ZIEHEN_SAMPLES, ...STEHEN_SAMPLES];
+// ============ E07 geben:拆装时刻主角 ============
+// aufgeben 的完成时助动词是 haben;分词 aufgegeben 里词干元音不变(geben → gegeben)
+export const GEBEN_SAMPLES: WordEntry[] = [
+  {
+    id: 'aufgeben', stem: 'geben', surface: 'aufgeben', pos: 'v', separable: true,
+    morphemes: [P('auf', 'auf'), S('geb'), E('en')],
+    ipa: '[ˈaʊ̯fˌɡeːbn̩]',
+    zh: '放弃;托运', en: 'to give up; to check in (luggage)',
+    glossZh: 'auf + geb 给 → 把手里的交出去 = 放弃。',
+    example: 'Ich gebe nicht auf.',
+    exampleZh: '我不放弃。',
+    hl: [{ t: 'gebe', c: COLORS.stem }, { t: 'auf', c: COLORS.prefix.auf }],
+    sepMoment: true,
+    sepForms: {
+      wrong: 'Ich aufgebe nicht.',
+      wrongHl: 'aufgebe',
+      wrongZh: '前缀留在原位 —— 德语不答应',
+      mid: 'Ich gebe nicht',
+      midHl: 'gebe',
+      midZh: '前缀跳到句尾,动词词干占领第二位(V2 规则)',
+      past: 'Ich habe nicht aufgegeben.',
+      pastZh: '完成时:ge 钻进前缀和词干中间',
+      pastChips: { prefix: 'auf', ge: 'ge', stem: 'geben' },
+      stressNote: 'ÁUFgeben:重音落在前缀上',
+      aux: { t: 'habe', noteZh: '原形是 haben;分词里词干不变' },
+    },
+  },
+];
+
+export const ALL_WORDS: WordEntry[] = [...SETZEN_LINE, ...E02_SAMPLES, ...FAHREN_SAMPLES, ...ZIEHEN_SAMPLES, ...STEHEN_SAMPLES, ...GEBEN_SAMPLES];
 
 export const wordById = (id: string): WordEntry => {
   const w = ALL_WORDS.find((x) => x.id === id);
