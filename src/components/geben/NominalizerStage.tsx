@@ -66,8 +66,9 @@ const Lane: React.FC<{ lane: GebenLane; i: number; frame: number }> = ({ lane, i
   const k = Math.min(1, ...rowsTags.map((row) => (TAG_X1 - TAG_X0) / rowTotal(row)));
   const fs = 24 * k;
   const span = Math.max(1, revealEnd - start - 20);
-  const driftAt = lane.id === 'gabe' ? S7.start['s7.gabe.drift'] : Infinity;
-  const driftP = seg(frame, driftAt, driftAt + 14);
+  // 其他道没有漂移节拍:直接取 0(用 Infinity 代入 seg 会得到 0/0 = NaN,透明度失效,名词牌提前露出)
+  const driftAt = S7.start['s7.gabe.drift'];
+  const driftP = lane.id === 'gabe' ? seg(frame, driftAt, driftAt + 14) : 0;
   const top = y + (laneH - (rows * TAG_H + (rows - 1) * (ROW_PITCH - TAG_H))) / 2;
   let idx = 0;
   const tags = rowsTags.flatMap((row, r) => {
