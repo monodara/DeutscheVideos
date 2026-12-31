@@ -1,0 +1,622 @@
+{
+  "s0.count": {
+    "frames": 76,
+    "voice": "二十一个前缀,二十一个动词。"
+  },
+  "s0.der": {
+    "frames": 55,
+    "voice": "一边是阳性,十六个;"
+  },
+  "s0.die": {
+    "frames": 59,
+    "voice": "一边是阴性,十七个。"
+  },
+  "s0.gaps": {
+    "frames": 88,
+    "voice": "只有一个前缀,一个名词都没有。"
+  },
+  "s0.next": {
+    "frames": 47,
+    "voice": "我们逐个来看。"
+  },
+  "s0.nouns": {
+    "frames": 80,
+    "voice": "名词有三十三个,比动词还多。"
+  },
+  "s0.pair": {
+    "frames": 102,
+    "voice": "上一集的站着和让它站,也是这样一对。"
+  },
+  "s0.prefix": {
+    "frames": 35,
+    "voice": "给它加上前缀,"
+  },
+  "s0.prev": {
+    "frames": 50,
+    "voice": "一个人,自己坐着。"
+  },
+  "s0.two": {
+    "frames": 63,
+    "voice": "因为名词有两个出口:"
+  },
+  "s0.verb": {
+    "frames": 76,
+    "voice": "这一集,让它坐下,把它放好。"
+  },
+  "s1.machine": {
+    "frames": 53,
+    "voice": "这是一台造词机。"
+  },
+  "s1.prefix": {
+    "frames": 34,
+    "voice": "装上一个前缀,"
+  },
+  "s1.satz": {
+    "frames": 95,
+    "voice": "上面的出口,元音换一下,得到一个阳性名词,"
+  },
+  "s1.satz.mean": {
+    "frames": 43,
+    "voice": "意思是营业额;"
+  },
+  "s1.setzung": {
+    "frames": 96,
+    "voice": "下面的出口,加一个词尾,得到一个阴性名词,"
+  },
+  "s1.setzung.mean": {
+    "frames": 51,
+    "voice": "意思是实施。"
+  },
+  "s1.split": {
+    "frames": 73,
+    "voice": "这一集,名词机有两个出口。"
+  },
+  "s1.stem": {
+    "frames": 32,
+    "voice": "放进一个词干,"
+  },
+  "s1.theme": {
+    "frames": 92,
+    "voice": "同一个动词,两个名词,意思分家。"
+  },
+  "s1.verb": {
+    "frames": 115,
+    "voice": "出来一个新动词,意思是实施,也指挪位置。"
+  },
+  "s2.a": {
+    "frames": 72,
+    "voice": "A区:十一个可分前缀。"
+  },
+  "s2.b": {
+    "frames": 61,
+    "voice": "B区:六个不可分前缀,"
+  },
+  "s2.b2": {
+    "frames": 62,
+    "voice": "像黑盒,只看结果。"
+  },
+  "s2.c": {
+    "frames": 42,
+    "voice": "C区:两个前缀,"
+  },
+  "s2.c2": {
+    "frames": 76,
+    "voice": "能分也能不分,意思不一样。"
+  },
+  "s2.intro": {
+    "frames": 65,
+    "voice": "整台机器分成三个区。"
+  },
+  "s2.next": {
+    "frames": 51,
+    "voice": "先从 A 区开始。"
+  },
+  "s2.x": {
+    "frames": 88,
+    "voice": "旁边还有两个复合前缀,也能分开。"
+  },
+  "s3.ab.act": {
+    "frames": 64,
+    "voice": "拿下来,放下。"
+  },
+  "s3.ab.satz": {
+    "frames": 100,
+    "voice": "阳性名词是段落,也是鞋跟和销路。"
+  },
+  "s3.ab.setzung": {
+    "frames": 59,
+    "voice": "阴性名词是罢免。"
+  },
+  "s3.ab.verb": {
+    "frames": 92,
+    "voice": "意思是摘下、放下,也指罢免。"
+  },
+  "s3.an.act": {
+    "frames": 98,
+    "voice": "靠上去。笔尖碰到纸,准备开始。"
+  },
+  "s3.an.satz": {
+    "frames": 71,
+    "voice": "阳性名词是思路和开端。"
+  },
+  "s3.an.setzung": {
+    "frames": 107,
+    "voice": "阴性名词是确定日期或人选,比较正式。"
+  },
+  "s3.an.verb": {
+    "frames": 101,
+    "voice": "意思是靠上和着手,也指安排日期。"
+  },
+  "s3.auf.act": {
+    "frames": 56,
+    "voice": "往上放。戴上帽子。"
+  },
+  "s3.auf.empty": {
+    "frames": 62,
+    "voice": "阴性那一格,是空的。"
+  },
+  "s3.auf.satz": {
+    "frames": 62,
+    "voice": "阳性名词是作文。"
+  },
+  "s3.auf.verb": {
+    "frames": 83,
+    "voice": "意思是戴上,也指起草文件。"
+  },
+  "s3.aus.act": {
+    "frames": 37,
+    "voice": "放到外面。"
+  },
+  "s3.aus.satz": {
+    "frames": 83,
+    "voice": "阳性名词是麻风病,很少用。"
+  },
+  "s3.aus.setzung": {
+    "frames": 79,
+    "voice": "阴性名词是中止和缓刑。"
+  },
+  "s3.aus.verb": {
+    "frames": 76,
+    "voice": "意思是遗弃,也指中断。"
+  },
+  "s3.bei.act": {
+    "frames": 82,
+    "voice": "意思是安葬,也指添加。"
+  },
+  "s3.bei.satz": {
+    "frames": 98,
+    "voice": "阳性名词是语法里的同位语,很少用。"
+  },
+  "s3.bei.setzung": {
+    "frames": 65,
+    "voice": "阴性名词是葬礼。"
+  },
+  "s3.ein.act": {
+    "frames": 52,
+    "voice": "第一根,装进去。"
+  },
+  "s3.ein.satz": {
+    "frames": 93,
+    "voice": "阳性名词是投入、出动,也是赌注。"
+  },
+  "s3.ein.setzung": {
+    "frames": 76,
+    "voice": "阴性名词是任命和设立。"
+  },
+  "s3.ein.verb": {
+    "frames": 85,
+    "voice": "意思是装入、投入,也指任命。"
+  },
+  "s3.fest.act": {
+    "frames": 59,
+    "voice": "固定住。把日期定下来。"
+  },
+  "s3.fest.setzung": {
+    "frames": 74,
+    "voice": "只有阴性名词,也是规定。"
+  },
+  "s3.fest.verb": {
+    "frames": 51,
+    "voice": "意思是规定。"
+  },
+  "s3.fort.act": {
+    "frames": 40,
+    "voice": "接着往前。"
+  },
+  "s3.fort.satz": {
+    "frames": 93,
+    "voice": "阳性名词是身体上的突起,很少用。"
+  },
+  "s3.fort.setzung": {
+    "frames": 84,
+    "voice": "阴性名词是继续,也是续集。"
+  },
+  "s3.fort.verb": {
+    "frames": 54,
+    "voice": "意思是继续。"
+  },
+  "s3.intro.first": {
+    "frames": 61,
+    "voice": "先看最常用的五根。"
+  },
+  "s3.intro.pipes": {
+    "frames": 62,
+    "voice": "它有十一根可分前缀的管道,"
+  },
+  "s3.intro.two": {
+    "frames": 78,
+    "voice": "每根管道末端,有两个名词槽。"
+  },
+  "s3.intro.verb": {
+    "frames": 99,
+    "voice": "这个动词,意思是让它坐,把它放好。"
+  },
+  "s3.outro.count": {
+    "frames": 54,
+    "voice": "十一根管,十一个新动词,"
+  },
+  "s3.outro.drift": {
+    "frames": 76,
+    "voice": "黄色的几个,意思都漂远了。"
+  },
+  "s3.outro.nouns": {
+    "frames": 63,
+    "voice": "阳性十个,阴性八个。"
+  },
+  "s3.um.act": {
+    "frames": 50,
+    "voice": "换个地方放。"
+  },
+  "s3.um.satz": {
+    "frames": 90,
+    "voice": "阳性名词是营业额,已经漂远了。"
+  },
+  "s3.um.setzung": {
+    "frames": 56,
+    "voice": "阴性名词是实施。"
+  },
+  "s3.um.verb": {
+    "frames": 92,
+    "voice": "意思是挪位置,也是实施和转化。"
+  },
+  "s3.vor.act": {
+    "frames": 56,
+    "voice": "往前放,端上来。"
+  },
+  "s3.vor.satz": {
+    "frames": 88,
+    "voice": "阳性名词是决心,意思漂远了。"
+  },
+  "s3.voraus.act": {
+    "frames": 111,
+    "voice": "再看两个复合前缀。第一个,预先放好。"
+  },
+  "s3.voraus.setzung": {
+    "frames": 62,
+    "voice": "只有阴性名词,前提。"
+  },
+  "s3.voraus.verb": {
+    "frames": 60,
+    "voice": "意思是以此为前提。"
+  },
+  "s3.zu.act": {
+    "frames": 68,
+    "voice": "往里加。意思是添加。"
+  },
+  "s3.zu.satz": {
+    "frames": 64,
+    "voice": "阳性名词是添加物。"
+  },
+  "s3.zusammen.act": {
+    "frames": 42,
+    "voice": "拼到一起。"
+  },
+  "s3.zusammen.setzung": {
+    "frames": 93,
+    "voice": "只有阴性名词,构成,也指复合词。"
+  },
+  "s3.zusammen.verb": {
+    "frames": 87,
+    "voice": "意思是组装,也指由什么组成。"
+  },
+  "s4.aux": {
+    "frames": 50,
+    "voice": "助动词和上集一样;"
+  },
+  "s4.end": {
+    "frames": 37,
+    "voice": "前缀跳到句尾,"
+  },
+  "s4.intro": {
+    "frames": 88,
+    "voice": "A区十一根管道,都是可分前缀。"
+  },
+  "s4.jump": {
+    "frames": 63,
+    "voice": "前缀在句子里会跳开。"
+  },
+  "s4.mid": {
+    "frames": 48,
+    "voice": "眼镜夹在中间。"
+  },
+  "s4.past": {
+    "frames": 80,
+    "voice": "完成时里,有个音节钻进中间。"
+  },
+  "s4.regular": {
+    "frames": 100,
+    "voice": "这个动词是规则变化,分词很好记。"
+  },
+  "s4.stress": {
+    "frames": 60,
+    "voice": "可分前缀要重读。"
+  },
+  "s4.v2": {
+    "frames": 47,
+    "voice": "动词词干站第二位,"
+  },
+  "s4.wrong": {
+    "frames": 91,
+    "voice": "像这样留在原位,德语不答应。"
+  },
+  "s5.be.noun": {
+    "frames": 109,
+    "voice": "两个名词:衣服的镶边,和演员阵容。"
+  },
+  "s5.be.verb": {
+    "frames": 86,
+    "voice": "第一个,意思是占座,也是占领。"
+  },
+  "s5.ent.extra": {
+    "frames": 122,
+    "voice": "常用的反而是动词原形当名词,意思是惊恐。"
+  },
+  "s5.ent.noun": {
+    "frames": 55,
+    "voice": "两个名词都少用。"
+  },
+  "s5.ent.skip": {
+    "frames": 78,
+    "voice": "它是动词原形,不计入总数。"
+  },
+  "s5.ent.verb": {
+    "frames": 61,
+    "voice": "意思是让人惊骇。"
+  },
+  "s5.er.noun": {
+    "frames": 69,
+    "voice": "名词是替代品,和替换。"
+  },
+  "s5.er.verb": {
+    "frames": 93,
+    "voice": "下一个,意思是替代,也是赔偿。"
+  },
+  "s5.intro": {
+    "frames": 82,
+    "voice": "B区六个不可分前缀,是黑盒。"
+  },
+  "s5.look": {
+    "frames": 62,
+    "voice": "看不见里面,只看出口。"
+  },
+  "s5.r1": {
+    "frames": 22,
+    "voice": "不重读,"
+  },
+  "s5.r2": {
+    "frames": 24,
+    "voice": "不跳尾,"
+  },
+  "s5.r3": {
+    "frames": 57,
+    "voice": "分词里没有那个音节。"
+  },
+  "s5.rules": {
+    "frames": 66,
+    "voice": "不可分前缀有三个标志:"
+  },
+  "s5.sum": {
+    "frames": 104,
+    "voice": "B区九个名词:阳性四个,阴性五个。"
+  },
+  "s5.ver.noun": {
+    "frames": 77,
+    "voice": "名词是典当,和调动。"
+  },
+  "s5.ver.verb": {
+    "frames": 98,
+    "voice": "意思是调职;学生升级也用它。"
+  },
+  "s5.wider.gap": {
+    "frames": 64,
+    "voice": "这是本集唯一的空位。"
+  },
+  "s5.wider.noun": {
+    "frames": 77,
+    "voice": "动词是反抗,却没有名词。"
+  },
+  "s5.wider.verb": {
+    "frames": 67,
+    "voice": "最后一个,管子卡住了。"
+  },
+  "s5.zer.noun": {
+    "frames": 77,
+    "voice": "名词只有阴性的一个,分解。"
+  },
+  "s5.zer.verb": {
+    "frames": 75,
+    "voice": "意思是分解,也指瓦解。"
+  },
+  "s6.durch.insep": {
+    "frames": 114,
+    "voice": "翻过来,意思是掺杂,里面混满了别的东西。"
+  },
+  "s6.durch.noun": {
+    "frames": 89,
+    "voice": "名词贯彻,来自可分的那一面。"
+  },
+  "s6.durch.satz": {
+    "frames": 68,
+    "voice": "另一个名词,是吞吐量。"
+  },
+  "s6.durch.sep": {
+    "frames": 131,
+    "voice": "第二根,重音在前面,意思是贯彻,把计划推行下去。"
+  },
+  "s6.face": {
+    "frames": 39,
+    "voice": "每根管子有两面,"
+  },
+  "s6.intro": {
+    "frames": 85,
+    "voice": "最后两个前缀,可分也可不分。"
+  },
+  "s6.key": {
+    "frames": 52,
+    "voice": "看重音落在哪儿。"
+  },
+  "s6.outro": {
+    "frames": 65,
+    "voice": "重音,就是翻面的开关。"
+  },
+  "s6.outro.side": {
+    "frames": 84,
+    "voice": "两根管,名词落在不同的面。"
+  },
+  "s6.ueber.insep": {
+    "frames": 85,
+    "voice": "翻过来,重音在后面,意思是翻译。"
+  },
+  "s6.ueber.noun": {
+    "frames": 94,
+    "voice": "名词翻译,来自不可分的那一面。"
+  },
+  "s6.ueber.satz": {
+    "frames": 78,
+    "voice": "另一个名词也有,但很少用。"
+  },
+  "s6.ueber.sep": {
+    "frames": 105,
+    "voice": "第一根,重音在前面,意思是摆渡过河。"
+  },
+  "s7.drift": {
+    "frames": 80,
+    "voice": "黄色的几个,意思已经漂远了。"
+  },
+  "s7.how": {
+    "frames": 78,
+    "voice": "这一集,两条传送带并排。"
+  },
+  "s7.intro": {
+    "frames": 51,
+    "voice": "名词化车间。"
+  },
+  "s7.pair": {
+    "frames": 85,
+    "voice": "十三个前缀,两条线都有名词。"
+  },
+  "s7.pair.key": {
+    "frames": 113,
+    "voice": "比如营业额和实施,一对名词,意思分了家。"
+  },
+  "s7.rare": {
+    "frames": 70,
+    "voice": "框出来的六个,很少用。"
+  },
+  "s7.satz": {
+    "frames": 106,
+    "voice": "第一条,词干里的元音变一下,变成阳性。"
+  },
+  "s7.satz.count": {
+    "frames": 74,
+    "voice": "十六个名词,全是阳性。"
+  },
+  "s7.setzung": {
+    "frames": 94,
+    "voice": "第二条,加一个词尾,变成阴性。"
+  },
+  "s7.setzung.count": {
+    "frames": 72,
+    "voice": "十七个名词,全是阴性。"
+  },
+  "s7.side.inf": {
+    "frames": 75,
+    "voice": "动词原形当名词,是中性。"
+  },
+  "s7.side.person": {
+    "frames": 90,
+    "voice": "旁支:指人的名词是阳性,比如译者;"
+  },
+  "s7.side.skip": {
+    "frames": 53,
+    "voice": "旁支都不计入总数。"
+  },
+  "s7.sum": {
+    "frames": 62,
+    "voice": "看构词,猜冠词:"
+  },
+  "s7.sum.das": {
+    "frames": 73,
+    "voice": "原形当名词,中性。"
+  },
+  "s7.sum.der": {
+    "frames": 46,
+    "voice": "变音的,阳性;"
+  },
+  "s7.sum.die": {
+    "frames": 55,
+    "voice": "加词尾的,一律阴性;"
+  },
+  "s8.bar": {
+    "frames": 95,
+    "voice": "阳性十六个,阴性十七个,几乎对半。"
+  },
+  "s8.intro": {
+    "frames": 59,
+    "voice": "回顾一下这台机器。"
+  },
+  "s8.key": {
+    "frames": 81,
+    "voice": "前缀改意思,构词定冠词。"
+  },
+  "s8.next": {
+    "frames": 70,
+    "voice": "下一集,换一个新词干。"
+  },
+  "s8.next2": {
+    "frames": 86,
+    "voice": "意思是拿,看它能造出多少词。"
+  },
+  "s8.nouns": {
+    "frames": 77,
+    "voice": "三十三个名词,一个空位。"
+  },
+  "s8.satz": {
+    "frames": 81,
+    "voice": "光是词干名词,就有九个意思。"
+  },
+  "s8.stem": {
+    "frames": 56,
+    "voice": "一个词干,意思是让它坐,"
+  },
+  "s8.verbs": {
+    "frames": 58,
+    "voice": "二十一个前缀,二十一个动词,"
+  },
+  "s8.vs1": {
+    "frames": 64,
+    "voice": "第六集,阳性十四个;"
+  },
+  "s8.vs2": {
+    "frames": 64,
+    "voice": "第七集,阴性十六个;"
+  },
+  "s8.vs3": {
+    "frames": 52,
+    "voice": "上一集,全是阴性;"
+  },
+  "s8.why": {
+    "frames": 98,
+    "voice": "这一集两条传送带都走,所以对半分。"
+  }
+}
