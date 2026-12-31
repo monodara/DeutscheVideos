@@ -394,7 +394,36 @@ export const GEBEN_SAMPLES: WordEntry[] = [
   },
 ];
 
-export const ALL_WORDS: WordEntry[] = [...SETZEN_LINE, ...E02_SAMPLES, ...FAHREN_SAMPLES, ...ZIEHEN_SAMPLES, ...STEHEN_SAMPLES, ...GEBEN_SAMPLES];
+// ============ E08 stellen:拆装时刻主角 ============
+// vorstellen(sich ~ 自我介绍):反身代词 mich 夹在词干和前缀之间;stellen 是规则动词,分词 vorgestellt
+export const STELLEN_SAMPLES: WordEntry[] = [
+  {
+    id: 'vorstellen', stem: 'stellen', surface: 'vorstellen', pos: 'v', separable: true,
+    morphemes: [P('vor', 'vor'), S('stell'), E('en')],
+    ipa: '[ˈfoːɐ̯ˌʃtɛlən]',
+    zh: '介绍;想象(sich ~)', en: 'to introduce; to imagine',
+    glossZh: 'vor 向前 + stell 放 → 把人放到前面 = 介绍。',
+    example: 'Ich stelle mich vor.',
+    exampleZh: '我来自我介绍。',
+    hl: [{ t: 'stelle', c: COLORS.stem }, { t: 'vor', c: COLORS.prefix.vor }],
+    sepMoment: true,
+    sepForms: {
+      wrong: 'Ich vorstelle mich.',
+      wrongHl: 'vorstelle',
+      wrongZh: '前缀留在原位 —— 德语不答应',
+      mid: 'Ich stelle mich',
+      midHl: 'stelle',
+      midZh: '前缀跳到句尾,词干占第二位,mich 夹在中间',
+      past: 'Ich habe mich vorgestellt.',
+      pastZh: '完成时:ge 钻进前缀和词干中间',
+      pastChips: { prefix: 'vor', ge: 'ge', stem: 'stellt' },
+      stressNote: 'VÓRstellen:重音落在前缀上',
+      aux: { t: 'habe', noteZh: '原形是 haben;stellen 是规则动词,分词 -t 结尾' },
+    },
+  },
+];
+
+export const ALL_WORDS: WordEntry[] = [...SETZEN_LINE, ...E02_SAMPLES, ...FAHREN_SAMPLES, ...ZIEHEN_SAMPLES, ...STEHEN_SAMPLES, ...GEBEN_SAMPLES, ...STELLEN_SAMPLES];
 
 export const wordById = (id: string): WordEntry => {
   const w = ALL_WORDS.find((x) => x.id === id);

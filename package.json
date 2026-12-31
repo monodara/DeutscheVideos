@@ -5,12 +5,11 @@
   "description": "Wortwerk · 德语造词厂 — data-driven Remotion video series for German word formation",
   "scripts": {
     "studio": "remotion studio",
-    "render:e02": "remotion render E02Pipes out/e02-pipes.mp4",
-    "render:e03": "remotion render E03Setzen out/e03-setzen.mp4",
     "render:e04": "remotion render E04Fahren out/e04-fahren.mp4",
     "render:e05": "remotion render E05Ziehen out/e05-ziehen.mp4",
     "render:e06": "remotion render E06Stehen out/e06-stehen.mp4",
-    "render:e07": "remotion render E07Geben out/e07-geben.mp4"
+    "render:e07": "remotion render E07Geben out/e07-geben.mp4",
+    "render:e08": "remotion render E08Stellen out/e08-stellen.mp4"
   },
   "dependencies": {
     "@remotion/cli": "^4.0.0",

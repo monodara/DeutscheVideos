@@ -1,31 +1,14 @@
 import React from 'react';
 import { Composition } from 'remotion';
-import { E02Pipes, E02_DURATION } from './episodes/E02Pipes';
-import { E03Setzen, E03_DURATION } from './episodes/E03Setzen';
 import { E04Fahren, E04_DURATION } from './episodes/E04Fahren';
 import { E05Ziehen, E05_DURATION } from './episodes/E05Ziehen';
 import { E06Stehen, E06_DURATION } from './episodes/E06Stehen';
 import { E07Geben, E07_DURATION } from './episodes/E07Geben';
+import { E08Stellen, E08_DURATION } from './episodes/E08Stellen';
 
 export const RemotionRoot: React.FC = () => {
   return (
     <>
-      <Composition
-        id="E02Pipes"
-        component={E02Pipes}
-        durationInFrames={E02_DURATION}
-        fps={30}
-        width={1920}
-        height={1080}
-      />
-      <Composition
-        id="E03Setzen"
-        component={E03Setzen}
-        durationInFrames={E03_DURATION}
-        fps={30}
-        width={1920}
-        height={1080}
-      />
       <Composition
         id="E04Fahren"
         component={E04Fahren}
@@ -54,6 +37,14 @@ export const RemotionRoot: React.FC = () => {
         id="E07Geben"
         component={E07Geben}
         durationInFrames={E07_DURATION}
+        fps={30}
+        width={1920}
+        height={1080}
+      />
+      <Composition
+        id="E08Stellen"
+        component={E08Stellen}
+        durationInFrames={E08_DURATION}
         fps={30}
         width={1920}
         height={1080}
