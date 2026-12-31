@@ -10,7 +10,8 @@
     "render:e06": "remotion render E06Stehen out/e06-stehen.mp4",
     "render:e07": "remotion render E07Geben out/e07-geben.mp4",
     "render:e08": "remotion render E08Stellen out/e08-stellen.mp4",
-    "render:e09": "remotion render E09Setzen out/e09-setzen.mp4"
+    "render:e09": "remotion render E09Setzen out/e09-setzen.mp4",
+    "render:e10": "remotion render E10Nehmen out/e10-nehmen.mp4"
   },
   "dependencies": {
     "@remotion/cli": "^4.0.0",

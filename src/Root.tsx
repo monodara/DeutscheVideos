@@ -6,6 +6,7 @@ import { E06Stehen, E06_DURATION } from './episodes/E06Stehen';
 import { E07Geben, E07_DURATION } from './episodes/E07Geben';
 import { E08Stellen, E08_DURATION } from './episodes/E08Stellen';
 import { E09Setzen, E09_DURATION } from './episodes/E09Setzen';
+import { E10Nehmen, E10_DURATION } from './episodes/E10Nehmen';
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -54,6 +55,14 @@ export const RemotionRoot: React.FC = () => {
         id="E09Setzen"
         component={E09Setzen}
         durationInFrames={E09_DURATION}
+        fps={30}
+        width={1920}
+        height={1080}
+      />
+      <Composition
+        id="E10Nehmen"
+        component={E10Nehmen}
+        durationInFrames={E10_DURATION}
         fps={30}
         width={1920}
         height={1080}

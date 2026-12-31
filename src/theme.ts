@@ -47,6 +47,11 @@ export const COLORS = {
     fort: '#C084FC', // 继续往前(E09 setzen:fortsetzen)
     voraus: '#FCA5A5', // 预先(E09 setzen:复合前缀,vor 的浅色)
     zusammen: '#C7D2FE', // 合到一起(E09 setzen:复合前缀)
+    teil: '#BEF264', // 分得一份(E10 nehmen:teilnehmen)
+    wahr: '#67E8F9', // 注意到(E10 nehmen:wahrnehmen)
+    weg: '#FCA5A5', // 拿开(E10 nehmen:wegnehmen)
+    zurueck: '#C4B5FD', // 拿回来(E10 nehmen:zurücknehmen)
+    entgegen: '#FDBA74', // 迎面(E10 nehmen:复合前缀 entgegennehmen)
     black: '#1B1B22', // 黑盒机身填充(哑黑)—— 只用于画机箱体
     blackGold: '#D9B452', // 黑盒的图例色(芯片/标注/管道/图例)—— 深底上必须用金色
   },

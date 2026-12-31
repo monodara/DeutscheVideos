@@ -1,0 +1,578 @@
+{
+  "s0.count": {
+    "frames": 76,
+    "voice": "二十一个前缀,二十一个动词。"
+  },
+  "s0.die": {
+    "frames": 45,
+    "voice": "全是阴性。"
+  },
+  "s0.gaps": {
+    "frames": 70,
+    "voice": "只有一个前缀,配不出名词。"
+  },
+  "s0.nahme": {
+    "frames": 71,
+    "voice": "它的名词,单独并不存在。"
+  },
+  "s0.next": {
+    "frames": 47,
+    "voice": "我们逐个来看。"
+  },
+  "s0.nouns": {
+    "frames": 30,
+    "voice": "二十个名词,"
+  },
+  "s0.only": {
+    "frames": 57,
+    "voice": "只活在前缀词里。"
+  },
+  "s0.prefix": {
+    "frames": 35,
+    "voice": "给它加上前缀,"
+  },
+  "s0.prev": {
+    "frames": 56,
+    "voice": "上一集,把它放下。"
+  },
+  "s0.verb": {
+    "frames": 52,
+    "voice": "这一集,把它拿起来。"
+  },
+  "s1.machine": {
+    "frames": 53,
+    "voice": "这是一台造词机。"
+  },
+  "s1.noun": {
+    "frames": 72,
+    "voice": "再进名词机,词干里的元音换一下,"
+  },
+  "s1.prefix": {
+    "frames": 34,
+    "voice": "装上一个前缀,"
+  },
+  "s1.result": {
+    "frames": 54,
+    "voice": "得到一个阴性名词。"
+  },
+  "s1.senses": {
+    "frames": 86,
+    "voice": "意思是接纳,也是照片和录音。"
+  },
+  "s1.stem": {
+    "frames": 32,
+    "voice": "放进一个词干,"
+  },
+  "s1.theme": {
+    "frames": 82,
+    "voice": "这一集,名词几乎都长这个样子。"
+  },
+  "s1.verb": {
+    "frames": 109,
+    "voice": "出来一个新动词,意思是拾起,也是接纳。"
+  },
+  "s2.a": {
+    "frames": 74,
+    "voice": "A区:十四个可分前缀。"
+  },
+  "s2.b": {
+    "frames": 58,
+    "voice": "B区:四个不可分前缀,"
+  },
+  "s2.b2": {
+    "frames": 62,
+    "voice": "像黑盒,只看结果。"
+  },
+  "s2.c": {
+    "frames": 42,
+    "voice": "C区只有一个前缀,"
+  },
+  "s2.c2": {
+    "frames": 76,
+    "voice": "能分也能不分,意思不一样。"
+  },
+  "s2.intro": {
+    "frames": 65,
+    "voice": "整台机器分成三个区。"
+  },
+  "s2.next": {
+    "frames": 51,
+    "voice": "先从 A 区开始。"
+  },
+  "s2.x": {
+    "frames": 88,
+    "voice": "旁边还有两个复合前缀,也能分开。"
+  },
+  "s3.ab.act": {
+    "frames": 56,
+    "voice": "拿下来。摘下帽子。"
+  },
+  "s3.ab.noun": {
+    "frames": 73,
+    "voice": "名词是减少和验收。"
+  },
+  "s3.ab.verb": {
+    "frames": 92,
+    "voice": "意思是取下、验收,也指变瘦。"
+  },
+  "s3.an.act": {
+    "frames": 58,
+    "voice": "第一根,伸手接过来。"
+  },
+  "s3.an.noun": {
+    "frames": 104,
+    "voice": "名词是接受,也是假设,意思漂远了。"
+  },
+  "s3.an.verb": {
+    "frames": 82,
+    "voice": "意思是接受、录用,也是假设。"
+  },
+  "s3.auf.act": {
+    "frames": 44,
+    "voice": "从地上拾起来。"
+  },
+  "s3.auf.noun": {
+    "frames": 89,
+    "voice": "名词是接纳,也是照片和录音。"
+  },
+  "s3.auf.verb": {
+    "frames": 92,
+    "voice": "意思是拾起、接纳,也是拍摄。"
+  },
+  "s3.aus.act": {
+    "frames": 54,
+    "voice": "从一排里拿出一个。"
+  },
+  "s3.aus.noun": {
+    "frames": 48,
+    "voice": "名词是例外。"
+  },
+  "s3.aus.verb": {
+    "frames": 97,
+    "voice": "意思是掏出,也指排除在外。"
+  },
+  "s3.ein.act": {
+    "frames": 67,
+    "voice": "拿进来。钱放进钱箱。"
+  },
+  "s3.ein.noun": {
+    "frames": 75,
+    "voice": "名词是收入,也是服药。"
+  },
+  "s3.ein.verb": {
+    "frames": 96,
+    "voice": "意思是收取,也指服药和占领。"
+  },
+  "s3.entgegen.act": {
+    "frames": 110,
+    "voice": "再看两个复合前缀。第一个,迎上去接。"
+  },
+  "s3.entgegen.noun": {
+    "frames": 56,
+    "voice": "名词是接收。"
+  },
+  "s3.entgegen.verb": {
+    "frames": 70,
+    "voice": "意思是接收和受理。"
+  },
+  "s3.fest.act": {
+    "frames": 135,
+    "voice": "最后四根,快速过一遍。抓住不放,意思是逮捕。"
+  },
+  "s3.fest.noun": {
+    "frames": 56,
+    "voice": "名词也是逮捕。"
+  },
+  "s3.heraus.act": {
+    "frames": 43,
+    "voice": "从里面取出来。"
+  },
+  "s3.heraus.noun": {
+    "frames": 69,
+    "voice": "名词是取出,很少用。"
+  },
+  "s3.heraus.verb": {
+    "frames": 107,
+    "voice": "意思是取出,加上反身代词是放肆。"
+  },
+  "s3.hin.act": {
+    "frames": 67,
+    "voice": "只好接受,忍了。"
+  },
+  "s3.hin.noun": {
+    "frames": 70,
+    "voice": "名词是忍受,很少用。"
+  },
+  "s3.intro.first": {
+    "frames": 61,
+    "voice": "先看最常用的五根。"
+  },
+  "s3.intro.one": {
+    "frames": 78,
+    "voice": "每根管道末端,有一个名词槽。"
+  },
+  "s3.intro.pipes": {
+    "frames": 62,
+    "voice": "它有十四根可分前缀的管道,"
+  },
+  "s3.intro.verb": {
+    "frames": 89,
+    "voice": "这个动词,意思是拿,把它拿起来。"
+  },
+  "s3.mit.act": {
+    "frames": 87,
+    "voice": "带着一起走。出门带上雨伞。"
+  },
+  "s3.mit.noun": {
+    "frames": 59,
+    "voice": "名词是携带。"
+  },
+  "s3.mit.verb": {
+    "frames": 95,
+    "voice": "意思是随身带走,也指捎人一程。"
+  },
+  "s3.outro.count": {
+    "frames": 59,
+    "voice": "十四根管,十四个新动词,"
+  },
+  "s3.outro.drift": {
+    "frames": 76,
+    "voice": "黄色的几个,意思都漂远了。"
+  },
+  "s3.outro.nouns": {
+    "frames": 72,
+    "voice": "十四个名词,全是阴性。"
+  },
+  "s3.outro.rare": {
+    "frames": 65,
+    "voice": "变暗的三个,很少用。"
+  },
+  "s3.teil.act": {
+    "frames": 101,
+    "voice": "再看五根中速的。拿一份,加入进来。"
+  },
+  "s3.teil.noun": {
+    "frames": 79,
+    "voice": "名词是参加,也是同情。"
+  },
+  "s3.teil.verb": {
+    "frames": 53,
+    "voice": "意思是参加。"
+  },
+  "s3.vor.act": {
+    "frames": 72,
+    "voice": "拿到面前,准备动手。"
+  },
+  "s3.vor.noun": {
+    "frames": 71,
+    "voice": "名词是实施,多见于公文。"
+  },
+  "s3.vor.verb": {
+    "frames": 116,
+    "voice": "意思是着手进行,加上反身代词是打算。"
+  },
+  "s3.wahr.act": {
+    "frames": 57,
+    "voice": "用眼睛和耳朵接收。"
+  },
+  "s3.wahr.noun": {
+    "frames": 134,
+    "voice": "名词是感知。注意,它不换元音,加的是另一个词尾。"
+  },
+  "s3.wahr.verb": {
+    "frames": 90,
+    "voice": "意思是感知,也指行使权利。"
+  },
+  "s3.weg.act": {
+    "frames": 41,
+    "voice": "拿走。"
+  },
+  "s3.weg.noun": {
+    "frames": 91,
+    "voice": "名词是拿走,法律用语,很少用。"
+  },
+  "s3.zu.act": {
+    "frames": 38,
+    "voice": "往上加。"
+  },
+  "s3.zu.noun": {
+    "frames": 51,
+    "voice": "名词是增加。"
+  },
+  "s3.zu.verb": {
+    "frames": 81,
+    "voice": "意思是增加,也指变胖。"
+  },
+  "s3.zurueck.act": {
+    "frames": 74,
+    "voice": "拿回去,意思是收回。"
+  },
+  "s3.zurueck.noun": {
+    "frames": 70,
+    "voice": "名词是撤回,很少用。"
+  },
+  "s4.aux": {
+    "frames": 50,
+    "voice": "助动词和上集一样;"
+  },
+  "s4.end": {
+    "frames": 37,
+    "voice": "前缀跳到句尾,"
+  },
+  "s4.intro": {
+    "frames": 90,
+    "voice": "A区十四根管道,都是可分前缀。"
+  },
+  "s4.jump": {
+    "frames": 63,
+    "voice": "前缀在句子里会跳开。"
+  },
+  "s4.mid": {
+    "frames": 45,
+    "voice": "雨伞夹在中间。"
+  },
+  "s4.past": {
+    "frames": 80,
+    "voice": "完成时里,有个音节钻进中间。"
+  },
+  "s4.stress": {
+    "frames": 60,
+    "voice": "可分前缀要重读。"
+  },
+  "s4.strong": {
+    "frames": 90,
+    "voice": "但这个动词是强变化,分词不再以 t 结尾,"
+  },
+  "s4.v2": {
+    "frames": 47,
+    "voice": "动词词干站第二位,"
+  },
+  "s4.vowel": {
+    "frames": 67,
+    "voice": "元音也变了,变成 o。"
+  },
+  "s4.wrong": {
+    "frames": 91,
+    "voice": "像这样留在原位,德语不答应。"
+  },
+  "s5.be.extra": {
+    "frames": 92,
+    "voice": "常说的那个名词,也只是动词原形。"
+  },
+  "s5.be.gap": {
+    "frames": 64,
+    "voice": "这是本集唯一的空位。"
+  },
+  "s5.be.noun": {
+    "frames": 95,
+    "voice": "动词是举止表现,却没有这类名词。"
+  },
+  "s5.be.verb": {
+    "frames": 67,
+    "voice": "最后一个,管子卡住了。"
+  },
+  "s5.ent.noun": {
+    "frames": 91,
+    "voice": "名词是提取,比如抽血、取样。"
+  },
+  "s5.ent.verb": {
+    "frames": 98,
+    "voice": "第一个,意思是取出,也指从中得知。"
+  },
+  "s5.intro": {
+    "frames": 85,
+    "voice": "B区四个不可分前缀,是黑盒。"
+  },
+  "s5.look": {
+    "frames": 62,
+    "voice": "看不见里面,只看出口。"
+  },
+  "s5.r1": {
+    "frames": 22,
+    "voice": "不重读,"
+  },
+  "s5.r2": {
+    "frames": 24,
+    "voice": "不跳尾,"
+  },
+  "s5.r3": {
+    "frames": 57,
+    "voice": "分词里没有那个音节。"
+  },
+  "s5.rules": {
+    "frames": 66,
+    "voice": "不可分前缀有三个标志:"
+  },
+  "s5.sum": {
+    "frames": 79,
+    "voice": "B区三个名词,也全是阴性。"
+  },
+  "s5.unter.extra": {
+    "frames": 118,
+    "voice": "更常用的是动词原形当名词,意思是企业。"
+  },
+  "s5.unter.noun": {
+    "frames": 82,
+    "voice": "名词是行动,也指企业。"
+  },
+  "s5.unter.skip": {
+    "frames": 78,
+    "voice": "它是动词原形,不计入总数。"
+  },
+  "s5.unter.verb": {
+    "frames": 92,
+    "voice": "意思是进行,也指采取措施。"
+  },
+  "s5.ver.noun": {
+    "frames": 130,
+    "voice": "名词是审讯。它也不换元音,加的是另一个词尾。"
+  },
+  "s5.ver.verb": {
+    "frames": 103,
+    "voice": "下一个,意思是审讯,雅语里也指听到。"
+  },
+  "s6.face": {
+    "frames": 33,
+    "voice": "管子有两面,"
+  },
+  "s6.intro": {
+    "frames": 94,
+    "voice": "最后只剩一个前缀,可分也可不分。"
+  },
+  "s6.key": {
+    "frames": 52,
+    "voice": "看重音落在哪儿。"
+  },
+  "s6.outro": {
+    "frames": 65,
+    "voice": "重音,就是翻面的开关。"
+  },
+  "s6.ueber.insep": {
+    "frames": 116,
+    "voice": "翻过来,重音在后面,意思是接管,也是承担。"
+  },
+  "s6.ueber.note": {
+    "frames": 102,
+    "voice": "可分的读法很少用,常见的是接管。"
+  },
+  "s6.ueber.noun": {
+    "frames": 97,
+    "voice": "名词接管,来自不可分的那一面。"
+  },
+  "s6.ueber.sep": {
+    "frames": 85,
+    "voice": "重音在前面,意思是把大衣披上。"
+  },
+  "s7.drift": {
+    "frames": 80,
+    "voice": "黄色的几个,意思已经漂远了。"
+  },
+  "s7.how": {
+    "frames": 75,
+    "voice": "这一集,只有一条主传送带。"
+  },
+  "s7.intro": {
+    "frames": 51,
+    "voice": "名词化车间。"
+  },
+  "s7.main": {
+    "frames": 101,
+    "voice": "主线,词干里的元音变一下,变成阴性。"
+  },
+  "s7.main.count": {
+    "frames": 73,
+    "voice": "二十个名词,全是阴性。"
+  },
+  "s7.nehmung": {
+    "frames": 105,
+    "voice": "其中三个不换元音,加另一个词尾,也是阴性。"
+  },
+  "s7.rare": {
+    "frames": 69,
+    "voice": "框出来的四个,很少用。"
+  },
+  "s7.side.inf": {
+    "frames": 105,
+    "voice": "动词原形当名词,是中性,比如企业。"
+  },
+  "s7.side.person": {
+    "frames": 96,
+    "voice": "旁支:指人的名词是阳性,比如参加者;"
+  },
+  "s7.side.skip": {
+    "frames": 53,
+    "voice": "旁支都不计入总数。"
+  },
+  "s7.sum": {
+    "frames": 62,
+    "voice": "看构词,猜冠词:"
+  },
+  "s7.sum.das": {
+    "frames": 73,
+    "voice": "原形当名词,中性。"
+  },
+  "s7.sum.der": {
+    "frames": 47,
+    "voice": "指人的,阳性;"
+  },
+  "s7.sum.die": {
+    "frames": 72,
+    "voice": "变音的和加词尾的,一律阴性;"
+  },
+  "s8.bar": {
+    "frames": 83,
+    "voice": "全是阴性,一个阳性都没有。"
+  },
+  "s8.drift": {
+    "frames": 83,
+    "voice": "还有七个名词,意思漂远了。"
+  },
+  "s8.intro": {
+    "frames": 59,
+    "voice": "回顾一下这台机器。"
+  },
+  "s8.key": {
+    "frames": 81,
+    "voice": "前缀改意思,构词定冠词。"
+  },
+  "s8.next": {
+    "frames": 70,
+    "voice": "下一集,换一个新词干。"
+  },
+  "s8.next2": {
+    "frames": 84,
+    "voice": "意思是来,看它能造出多少词。"
+  },
+  "s8.nouns": {
+    "frames": 71,
+    "voice": "二十个名词,一个空位。"
+  },
+  "s8.stem": {
+    "frames": 47,
+    "voice": "一个词干,意思是拿,"
+  },
+  "s8.verbs": {
+    "frames": 58,
+    "voice": "二十一个前缀,二十一个动词,"
+  },
+  "s8.vs1": {
+    "frames": 64,
+    "voice": "第六集,阳性十四个;"
+  },
+  "s8.vs2": {
+    "frames": 64,
+    "voice": "第七集,阴性十六个;"
+  },
+  "s8.vs3": {
+    "frames": 53,
+    "voice": "第八集,全是阴性;"
+  },
+  "s8.vs4": {
+    "frames": 86,
+    "voice": "上一集,阳性十六个,阴性十七个;"
+  },
+  "s8.why": {
+    "frames": 92,
+    "voice": "这次靠的是词干变音,不是加词尾。"
+  }
+}

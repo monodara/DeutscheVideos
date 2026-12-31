@@ -224,6 +224,22 @@ export const E02_SAMPLES: WordEntry[] = [
     glossZh: 'mit 一起 + nehmen 拿 → 一起拿走。',
     example: 'Nimm den Regenschirm mit!',
     exampleZh: '带上伞!',
+    hl: [{ t: 'Nimm', c: COLORS.stem }, { t: 'mit', c: COLORS.prefix.mit }],
+    // E10 拆装时刻主角:强变化动词,分词 genommen
+    sepMoment: true,
+    sepForms: {
+      wrong: 'Ich mitnehme den Schirm.',
+      wrongHl: 'mitnehme',
+      wrongZh: '前缀留在原位 —— 德语不答应',
+      mid: 'Ich nehme den Schirm',
+      midHl: 'nehme',
+      midZh: '前缀跳到句尾,词干占第二位,den Schirm 夹在中间',
+      past: 'Ich habe den Schirm mitgenommen.',
+      pastZh: '完成时:ge 钻进前缀和词干中间',
+      pastChips: { prefix: 'mit', ge: 'ge', stem: 'nommen' },
+      stressNote: 'MÍTnehmen:重音落在前缀上',
+      aux: { t: 'habe', noteZh: '原形是 haben;nehmen 是强变化,分词 -nommen,元音变 o' },
+    },
   },
   {
     id: 'nachdenken', stem: 'denken', surface: 'nachdenken', pos: 'v', separable: true,
